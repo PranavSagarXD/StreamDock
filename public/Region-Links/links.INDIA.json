@@ -61,7 +61,7 @@
         },
         {
           "name": "KMMovies",
-          "url": "https://zm1.kmmovies.bond/",
+          "url": "https://kmmovies.casa/",
           "logo": "./logo/movies_shows/kmmovies.png",
           "enabled": true
         },
