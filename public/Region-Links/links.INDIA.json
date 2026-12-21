@@ -61,7 +61,7 @@
         },
         {
           "name": "KMMovies",
-          "url": "https://kmmovies.ink/",
+          "url": "https://kmmovies.homes/",
           "logo": "./logo/movies_shows/kmmovies.png",
           "enabled": true
         },
@@ -79,7 +79,7 @@
         },
         {
           "name": "moviesmod",
-          "url": "https://moviesmod.free/",
+          "url": "https://mmodlist.org/",
           "logo": "./logo/movies_shows/moviesmod.png",
           "enabled": true
         },
